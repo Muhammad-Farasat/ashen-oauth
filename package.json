@@ -1,0 +1,1 @@
+{"name":"ashen-oath","private":true,"type":"module","scripts":{"start":"node server.js","test":"node test.js"},"dependencies":{"three":"0.176.0","@fontsource/cinzel":"5.3.1","@fontsource/eb-garamond":"5.3.1"},"devDependencies":{"playwright":"1.56.1"}}
