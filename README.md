@@ -6,6 +6,12 @@ Open **Ashen-Oath.html** directly in desktop Chrome for the standalone edition. 
 
 A single-player, third-person combat prototype for desktop Chrome with WebGL 2. Run `npm start` from this directory and open [the game](http://127.0.0.1:4174/). The installed dependencies and all artwork are local. On another machine, run `npm install` first. Node 24 was used for testing.
 
+## Deploy to Vercel
+
+Import this repository with its root directory left at the repository root. The included `vercel.json` selects the Other framework preset, runs `npm run build`, and publishes `dist`. No environment variables are needed. Push these files and redeploy to apply the configuration; do not use `npm start` as the build command.
+
+The build copies the game and artwork into `dist` and publishes its browser dependencies under `vendor`, including fonts and licence files. To preview the deployment locally, run `npm run build`, then run `node ../server.js 4175` from inside `dist` and open http://127.0.0.1:4175/.
+
 ## Journey
 
 Follow the paved road through the Gravewood. Cross the hamlet and the Court of Cinders to reach the cathedral. Look behind houses on the left for an extra flask, and east of the court for a blade blessing. Golden crosses mark oathfires. Resting restores health and supplies, resets enemies ahead and records a checkpoint in the browser. Starting a new game replaces that save. Victory clears it.
